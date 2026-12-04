@@ -1,0 +1,10 @@
+Experiment,Model,Slice Accuracy (%),Slice Macro F1,Patient Accuracy (%),Patient Macro F1,Correct patients,Test patients
+E01,MRI CNN,64.0,0.51,66.67,0.525,10,15
+E02,CT CNN,60.0,0.503,60.0,0.423,9,15
+E03,Multimodal CNN,69.33,0.595,80.0,0.689,12,15
+E04,MRI ResNet50,69.33,0.598,80.0,0.741,12,15
+E05,CT ResNet50,60.0,0.461,66.67,0.525,10,15
+E06,Multimodal ResNet50,68.0,0.542,73.33,0.49,11,15
+E07,MRI EfficientNetB0,68.0,0.571,80.0,0.657,12,15
+E08,CT EfficientNetB0,66.67,0.532,73.33,0.556,11,15
+E09,Multimodal EfficientNetB0,78.67,0.636,80.0,0.657,12,15
